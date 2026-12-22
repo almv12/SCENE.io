@@ -37,31 +37,43 @@
   </url>
   <url>
     <loc>https://scena.uz/saksofon/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/saksofon/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/saksofon/"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://scena.uz/skripka/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/skripka/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/skripka/"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://scena.uz/violonchel/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/violonchel/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/violonchel/"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://scena.uz/ukulele/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/ukulele/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/ukulele/"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://scena.uz/akterskoe-masterstvo/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/akterskoe-masterstvo/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/aktyorlik-mahorati/"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://scena.uz/trinity/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/trinity/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/trinity/"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
   </url>
@@ -74,6 +86,8 @@
   </url>
   <url>
     <loc>https://scena.uz/vzroslym/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/vzroslym/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/kattalar/"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
   </url>
@@ -151,9 +165,114 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://scena.uz/uz/skripka/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/skripka/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/skripka/"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/ukulele/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/ukulele/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/ukulele/"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/saksofon/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/saksofon/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/saksofon/"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/violonchel/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/violonchel/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/violonchel/"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/aktyorlik-mahorati/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/akterskoe-masterstvo/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/aktyorlik-mahorati/"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/trinity/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/trinity/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/trinity/"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://scena.uz/uz/bolalar/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/deti/"/>
     <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/bolalar/"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/kattalar/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/vzroslym/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/kattalar/"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/bolalarning-musiqiy-rivojlanishi/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/muzykalnoe-razvitie-detey/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/bolalarning-musiqiy-rivojlanishi/"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/bolalar-uchun-musiqa-togaragi/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/muzykalnyy-kruzhok-dlya-detey/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/bolalar-uchun-musiqa-togaragi/"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/maktabgacha-yoshdagi-bolalar-uchun-musiqa/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/uroki-muzyki-dlya-doshkolnikov/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maktabgacha-yoshdagi-bolalar-uchun-musiqa/"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/xususiy-musiqa-darslari/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/chastnye-uroki-muzyki/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/xususiy-musiqa-darslari/"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/musiqa-kurslari/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/kursy-muzyki/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/musiqa-kurslari/"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/kattalar-uchun-xobbi/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/hobbi-dlya-vzroslyh/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/kattalar-uchun-xobbi/"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/osmirlar-uchun-musiqa/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/muzyka-dlya-podrostkov/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/osmirlar-uchun-musiqa/"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/cholgu-chalishni-organish/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/obuchenie-igre-na-instrumentah/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/cholgu-chalishni-organish/"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
   </url>
@@ -257,6 +376,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://scena.uz/uz/maqolalar/musiqaning-bola-rivojlanishiga-foydasi/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/maqolalar/gitara-chalishni-noldan-organish/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://scena.uz/uz/maqolalar/</loc>
     <lastmod>2026-12-22</lastmod>
     <priority>0.6</priority>
@@ -268,41 +397,57 @@
   </url>
   <url>
     <loc>https://scena.uz/muzykalnoe-razvitie-detey/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/muzykalnoe-razvitie-detey/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/bolalarning-musiqiy-rivojlanishi/"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://scena.uz/muzykalnyy-kruzhok-dlya-detey/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/muzykalnyy-kruzhok-dlya-detey/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/bolalar-uchun-musiqa-togaragi/"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://scena.uz/uroki-muzyki-dlya-doshkolnikov/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/uroki-muzyki-dlya-doshkolnikov/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maktabgacha-yoshdagi-bolalar-uchun-musiqa/"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://scena.uz/chastnye-uroki-muzyki/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/chastnye-uroki-muzyki/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/xususiy-musiqa-darslari/"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://scena.uz/kursy-muzyki/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/kursy-muzyki/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/musiqa-kurslari/"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://scena.uz/hobbi-dlya-vzroslyh/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/hobbi-dlya-vzroslyh/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/kattalar-uchun-xobbi/"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://scena.uz/muzyka-dlya-podrostkov/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/muzyka-dlya-podrostkov/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/osmirlar-uchun-musiqa/"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://scena.uz/obuchenie-igre-na-instrumentah/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/obuchenie-igre-na-instrumentah/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/cholgu-chalishni-organish/"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
   </url>
@@ -413,83 +558,5 @@
     <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/repetitsiya-bazasi/"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://scena.uz/samorazvitie/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/samorazvitie/"/>
-    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/ozini-rivojlantirish/"/>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://scena.uz/publichnye-vystupleniya/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://scena.uz/stati/muzyka-kak-antistress/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://scena.uz/stati/chem-zanyatsya-posle-raboty-v-tashkente/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://scena.uz/uz/saksofon/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/saksofon/"/>
-    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/saksofon/"/>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://scena.uz/uz/skripka/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/skripka/"/>
-    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/skripka/"/>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://scena.uz/uz/ukulele/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/ukulele/"/>
-    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/ukulele/"/>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://scena.uz/uz/aktyorlik/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/akterskoe-masterstvo/"/>
-    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/aktyorlik/"/>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://scena.uz/uz/trinity/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/trinity/"/>
-    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/trinity/"/>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://scena.uz/uz/kattalar/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/vzroslym/"/>
-    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/kattalar/"/>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://scena.uz/uz/ozini-rivojlantirish/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/samorazvitie/"/>
-    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/ozini-rivojlantirish/"/>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://scena.uz/uz/bolalar-togaraklari/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/muzykalnyy-kruzhok-dlya-detey/"/>
-    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/bolalar-togaraklari/"/>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.8</priority>
   </url>
 </urlset>
