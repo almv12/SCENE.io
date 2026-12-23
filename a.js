@@ -22,10 +22,28 @@ if(document.readyState!=='loading')fix();else document.addEventListener('DOMCont
 var prm={page:P,lang:lang,direction:dir||'-',kind:kind};
 try{ym(114914140,'params',{page_kind:kind,page_direction:dir||'-'});}catch(x){}
 window.__goal=function(n,m,place){var p={page:P,lang:lang,direction:dir||'-',kind:kind,place:place||'-'};try{ym(114914140,'reachGoal',n,p);}catch(x){}try{gtag('event',n==='booking'||n==='call'?'generate_lead':'contact',{method:m||n,page_path:P,direction:dir||'-',page_kind:kind,place:place||'-'});}catch(x){}try{ym(114914140,'reachGoal',n+'_'+kind);}catch(x){}};
+
+function leadMsg(f){var L=f.getAttribute('data-lang')||lang,g=function(n){var x=f.querySelector('[name='+n+']');return x?String(x.value||'').trim():''};
+var kid=g('who')==='kid',age=g('age'),nm=g('name');
+var W={ru:['Здравствуйте! Хочу на бесплатный пробный урок.','Направление: ','Для: ',kid?'ребёнка'+(age?', '+age+' лет':''):'себя (взрослый)','Удобное время: ','Имя: '],
+uz:['Assalomu alaykum! Bepul sinov darsiga yozilmoqchiman.',"Yo'nalish: ",'Kim uchun: ',kid?'bola'+(age?', '+age+' yosh':''):"o'zim (katta)",'Qulay vaqt: ','Ism: '],
+en:['Hello! I would like a free trial lesson.','Lesson: ','For: ',kid?'a child'+(age?', '+age+' y.o.':''):'myself (adult)','Preferred time: ','Name: ']}[L]||[];
+var t=W[0]+'\n'+W[1]+g('dir')+'\n'+W[2]+W[3]+'\n'+W[4]+g('time')+(nm?'\n'+W[5]+nm:'')+'\n(scena.uz'+P+')';return t}
+document.addEventListener('submit',function(ev){var f=ev.target;if(!f.classList||!f.classList.contains('lead-form'))return;ev.preventDefault();
+var u='https://t.me/Scene_uz?text='+encodeURIComponent(leadMsg(f));try{__goal('telegram','lead_form',f.getAttribute('data-place')||'form')}catch(x){}try{ym(114914140,'reachGoal','lead_form',{page:P,direction:dir||'-'})}catch(x){}
+var w=window.open(u,'_blank');if(!w)location.href=u;},true);
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href="#zapis"]');if(!a)return;var f=document.querySelector('.lead-form');ev.preventDefault();
+if(f){f.scrollIntoView({behavior:'smooth',block:'center'});var s=f.querySelector('select');if(s)setTimeout(function(){s.focus()},400)}else{location.href='https://t.me/Scene_uz?text='+encodeURIComponent(msg)}},true);
+function presel(){if(!dir)return;var F=document.querySelectorAll('.lead-form select[name=dir]');var M={'вокал':0,'гитара':1,'фортепиано':2,'барабаны':3,'скрипка':4,'укулеле':5,'саксофон':6,'виолончель':7,'актёрское мастерство':8};
+if(dir==='взрослые'){document.querySelectorAll('.lead-form select[name=who]').forEach(function(s){s.value='me'})}
+if(dir==='дети'){}
+var i=M[dir];if(i===undefined)return;F.forEach(function(s){s.selectedIndex=i})}
+document.addEventListener('change',function(ev){var t=ev.target;if(t.name==='who'){var f=t.closest('.lead-form');var a=f&&f.querySelector('.lf-age');if(a)a.style.display=t.value==='kid'?'':'none'}});
+if(document.readyState!=='loading')presel();else document.addEventListener('DOMContentLoaded',presel);
 document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
 var place=a.closest('.sticky')?'sticky':(a.closest('header')?'header':(a.closest('footer')?'footer':(a.closest('.cta')?'cta':(a.closest('.hero')?'hero':'body'))));
 if(h.indexOf('tel:')===0)__goal('call','phone',place);
-else if(h.indexOf('alteg.io')>-1)__goal('booking','altegio',place);
+else if(h==='#zapis')__goal('booking','form_open',place);
 else if(h.indexOf('t.me/')>-1)__goal('telegram','telegram',place);
 else if(h.indexOf('wa.me/')>-1||h.indexOf('whatsapp')>-1)__goal('whatsapp','whatsapp',place);
 else if(h.indexOf('instagram.com')>-1)__goal('instagram','instagram',place);},true);
