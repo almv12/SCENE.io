@@ -361,11 +361,15 @@
   </url>
   <url>
     <loc>https://scena.uz/stati/vokal-ili-fortepiano-dlya-rebenka/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/vokal-ili-fortepiano-dlya-rebenka/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/bolaga-vokal-yoki-pianino/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://scena.uz/stati/ukulele-dlya-nachinayushchih/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/ukulele-dlya-nachinayushchih/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/ukulele-boshlovchilar-uchun/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
@@ -416,6 +420,20 @@
     <loc>https://scena.uz/uz/maqolalar/bolani-necha-yoshdan-musiqaga-berish/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/s-kakogo-vozrasta-otdavat-rebenka-na-muzyku/"/>
     <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/bolani-necha-yoshdan-musiqaga-berish/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/maqolalar/ukulele-boshlovchilar-uchun/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/ukulele-dlya-nachinayushchih/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/ukulele-boshlovchilar-uchun/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/maqolalar/bolaga-vokal-yoki-pianino/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/vokal-ili-fortepiano-dlya-rebenka/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/bolaga-vokal-yoki-pianino/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
@@ -558,6 +576,11 @@
     <loc>https://scena.uz/en/hall-rental/</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/otzyvy/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://scena.uz/muzykalnoe-razvitie-detey/</loc>
