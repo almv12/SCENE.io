@@ -334,11 +334,15 @@
   </url>
   <url>
     <loc>https://scena.uz/stati/kakoy-sintezator-kupit-rebenku/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/kakoy-sintezator-kupit-rebenku/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/bolaga-qaysi-sintezator-olish/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://scena.uz/stati/uroki-na-barabanah-dlya-rebenka-i-vzroslogo/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/uroki-na-barabanah-dlya-rebenka-i-vzroslogo/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/baraban-darslari-bola-va-kattalar/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
@@ -351,11 +355,15 @@
   </url>
   <url>
     <loc>https://scena.uz/stati/kak-nauchitsya-igrat-na-sintezatore/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/kak-nauchitsya-igrat-na-sintezatore/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/sintezator-chalishni-noldan-organish/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://scena.uz/stati/kak-vybrat-gitaru-dlya-nachinayushchego/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/kak-vybrat-gitaru-dlya-nachinayushchego/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/boshlovchi-uchun-gitara-tanlash/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
@@ -375,6 +383,8 @@
   </url>
   <url>
     <loc>https://scena.uz/stati/akterskoe-masterstvo-dlya-vzroslyh/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/akterskoe-masterstvo-dlya-vzroslyh/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/kattalar-uchun-aktyorlik-mahorati/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
@@ -394,6 +404,8 @@
   </url>
   <url>
     <loc>https://scena.uz/stati/ukulele-ili-gitara/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/ukulele-ili-gitara/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/ukulele-yoki-gitara/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
@@ -420,6 +432,48 @@
     <loc>https://scena.uz/uz/maqolalar/bolani-necha-yoshdan-musiqaga-berish/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/s-kakogo-vozrasta-otdavat-rebenka-na-muzyku/"/>
     <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/bolani-necha-yoshdan-musiqaga-berish/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/maqolalar/bolaga-qaysi-sintezator-olish/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/kakoy-sintezator-kupit-rebenku/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/bolaga-qaysi-sintezator-olish/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/maqolalar/baraban-darslari-bola-va-kattalar/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/uroki-na-barabanah-dlya-rebenka-i-vzroslogo/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/baraban-darslari-bola-va-kattalar/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/maqolalar/sintezator-chalishni-noldan-organish/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/kak-nauchitsya-igrat-na-sintezatore/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/sintezator-chalishni-noldan-organish/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/maqolalar/boshlovchi-uchun-gitara-tanlash/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/kak-vybrat-gitaru-dlya-nachinayushchego/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/boshlovchi-uchun-gitara-tanlash/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/maqolalar/kattalar-uchun-aktyorlik-mahorati/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/akterskoe-masterstvo-dlya-vzroslyh/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/kattalar-uchun-aktyorlik-mahorati/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/maqolalar/ukulele-yoki-gitara/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/ukulele-ili-gitara/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/ukulele-yoki-gitara/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
