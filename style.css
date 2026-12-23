@@ -106,3 +106,27 @@ details p{margin:10px 0 0}
 .facts-t{width:100%;border-collapse:collapse}
 .facts-t th,.facts-t td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 .facts-t th{width:34%;color:var(--ink);font-weight:600}
+
+/* lead form (Dec 2026) */
+.lead-form{background:#fff;color:var(--txt);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:0 10px 30px rgba(15,23,42,.08);display:grid;gap:12px;text-align:left;max-width:440px;width:100%}
+.cta .lead-form{margin:8px auto 0}
+.lf-h{font-weight:800;font-size:20px;color:var(--ink)}
+.lf-sub{font-size:13px;color:#6B7280;margin-top:-6px}
+.lead-form label{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--ink)}
+.lead-form select,.lead-form input{font:inherit;font-weight:400;font-size:16px;padding:11px 12px;border:1px solid #D1D5DB;border-radius:10px;background:#fff;color:var(--txt);width:100%}
+.lead-form select:focus,.lead-form input:focus{outline:2px solid #FACC15;border-color:#FACC15}
+.lf-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lead-form .btn{width:100%;justify-content:center;border:0;cursor:pointer}
+.lf-alt{font-size:14px;text-align:center;color:#4B5563}
+.lf-note{font-size:13px;text-align:center;color:#15803D}
+.badge{display:inline-block;background:#FEF3C7;color:#92400E;font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px;margin-bottom:12px}
+.hero-ticks{margin:14px 0;padding:0}
+.rating a{font-weight:600;color:var(--ink);text-decoration:none}
+.rating a:hover{text-decoration:underline}
+.hero-home .hero-in{align-items:start}
+.nav{white-space:nowrap;gap:14px}
+@media (max-width:900px){.lead-form{max-width:none}.hero-home .lead-form{margin-top:8px}}
+@media (max-width:520px){.lf-row{grid-template-columns:1fr}}
+.hero-in>*{min-width:0}
+.hero-in img{max-width:100%;height:auto}
+img{max-width:100%;height:auto}
