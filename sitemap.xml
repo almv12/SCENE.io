@@ -389,6 +389,20 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://scena.uz/stati/kak-nauchitsya-igrat-na-skripke/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/kak-nauchitsya-igrat-na-skripke/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/skripka-chalishni-organish/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/stati/saksofon-s-nulya/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/saksofon-s-nulya/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/saksofon-noldan/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://scena.uz/stati/polza-muzyki-dlya-razvitiya-rebenka/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/polza-muzyki-dlya-razvitiya-rebenka/"/>
     <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/musiqaning-bola-rivojlanishiga-foydasi/"/>
@@ -411,6 +425,8 @@
   </url>
   <url>
     <loc>https://scena.uz/stati/chem-zanyat-rebenka-posle-shkoly/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/chem-zanyat-rebenka-posle-shkoly/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/maktabdan-keyin-bolani-nima-bilan-band-qilish/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
@@ -432,6 +448,27 @@
     <loc>https://scena.uz/uz/maqolalar/bolani-necha-yoshdan-musiqaga-berish/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/s-kakogo-vozrasta-otdavat-rebenka-na-muzyku/"/>
     <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/bolani-necha-yoshdan-musiqaga-berish/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/maqolalar/skripka-chalishni-organish/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/kak-nauchitsya-igrat-na-skripke/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/skripka-chalishni-organish/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/maqolalar/saksofon-noldan/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/saksofon-s-nulya/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/saksofon-noldan/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/maqolalar/maktabdan-keyin-bolani-nima-bilan-band-qilish/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/chem-zanyat-rebenka-posle-shkoly/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/maktabdan-keyin-bolani-nima-bilan-band-qilish/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
