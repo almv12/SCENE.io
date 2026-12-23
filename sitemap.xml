@@ -299,26 +299,36 @@
   </url>
   <url>
     <loc>https://scena.uz/stati/skolko-stoyat-uroki-muzyki-v-tashkente/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/skolko-stoyat-uroki-muzyki-v-tashkente/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/toshkentda-musiqa-darslari-narxi/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://scena.uz/stati/s-kakogo-vozrasta-otdavat-rebenka-na-muzyku/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/s-kakogo-vozrasta-otdavat-rebenka-na-muzyku/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/bolani-necha-yoshdan-musiqaga-berish/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://scena.uz/stati/mozhno-li-nauchitsya-pet-vzroslomu/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/mozhno-li-nauchitsya-pet-vzroslomu/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/kattalar-noldan-qoshiq-aytishni-organishi/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://scena.uz/stati/kakoy-instrument-vybrat-vzroslomu/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/kakoy-instrument-vybrat-vzroslomu/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/kattalar-uchun-qaysi-cholgu/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://scena.uz/stati/kak-vybrat-muzykalnuyu-shkolu-v-tashkente/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/kak-vybrat-muzykalnuyu-shkolu-v-tashkente/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/toshkentda-musiqa-maktabini-tanlash/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
@@ -334,6 +344,8 @@
   </url>
   <url>
     <loc>https://scena.uz/stati/akkordy-dlya-gitary/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/akkordy-dlya-gitary/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/gitara-akkordlari-boshlovchilar-uchun/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
@@ -354,11 +366,15 @@
   </url>
   <url>
     <loc>https://scena.uz/stati/polza-muzyki-dlya-razvitiya-rebenka/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/polza-muzyki-dlya-razvitiya-rebenka/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/musiqaning-bola-rivojlanishiga-foydasi/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://scena.uz/stati/kak-nauchitsya-igrat-na-gitare-s-nulya/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/kak-nauchitsya-igrat-na-gitare-s-nulya/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/gitara-chalishni-noldan-organish/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
@@ -374,51 +390,71 @@
   </url>
   <url>
     <loc>https://scena.uz/stati/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://scena.uz/uz/maqolalar/toshkentda-musiqa-darslari-narxi/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/skolko-stoyat-uroki-muzyki-v-tashkente/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/toshkentda-musiqa-darslari-narxi/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://scena.uz/uz/maqolalar/bolani-necha-yoshdan-musiqaga-berish/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/s-kakogo-vozrasta-otdavat-rebenka-na-muzyku/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/bolani-necha-yoshdan-musiqaga-berish/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://scena.uz/uz/maqolalar/gitara-akkordlari-boshlovchilar-uchun/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/akkordy-dlya-gitary/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/gitara-akkordlari-boshlovchilar-uchun/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://scena.uz/uz/maqolalar/kattalar-noldan-qoshiq-aytishni-organishi/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/mozhno-li-nauchitsya-pet-vzroslomu/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/kattalar-noldan-qoshiq-aytishni-organishi/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://scena.uz/uz/maqolalar/kattalar-uchun-qaysi-cholgu/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/kakoy-instrument-vybrat-vzroslomu/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/kattalar-uchun-qaysi-cholgu/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://scena.uz/uz/maqolalar/toshkentda-musiqa-maktabini-tanlash/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/kak-vybrat-muzykalnuyu-shkolu-v-tashkente/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/toshkentda-musiqa-maktabini-tanlash/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://scena.uz/uz/maqolalar/musiqaning-bola-rivojlanishiga-foydasi/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/polza-muzyki-dlya-razvitiya-rebenka/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/musiqaning-bola-rivojlanishiga-foydasi/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://scena.uz/uz/maqolalar/gitara-chalishni-noldan-organish/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/kak-nauchitsya-igrat-na-gitare-s-nulya/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/gitara-chalishni-noldan-organish/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://scena.uz/uz/maqolalar/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.6</priority>
   </url>
