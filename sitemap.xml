@@ -478,6 +478,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://scena.uz/arenda-zala/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/arenda-zala/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/zal-ijarasi/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/zal-ijarasi/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/arenda-zala/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/zal-ijarasi/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/en/hall-rental/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://scena.uz/muzykalnoe-razvitie-detey/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/muzykalnoe-razvitie-detey/"/>
     <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/bolalarning-musiqiy-rivojlanishi/"/>
