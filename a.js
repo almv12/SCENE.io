@@ -29,9 +29,17 @@ var W={ru:['Здравствуйте! Хочу на бесплатный про�
 uz:['Assalomu alaykum! Bepul sinov darsiga yozilmoqchiman.',"Yo'nalish: ",'Kim uchun: ',kid?'bola'+(age?', '+age+' yosh':''):"o'zim (katta)",'Qulay vaqt: ','Ism: '],
 en:['Hello! I would like a free trial lesson.','Lesson: ','For: ',kid?'a child'+(age?', '+age+' y.o.':''):'myself (adult)','Preferred time: ','Name: ']}[L]||[];
 var t=W[0]+'\n'+W[1]+g('dir')+'\n'+W[2]+W[3]+'\n'+W[4]+g('time')+(nm?'\n'+W[5]+nm:'')+'\n(scena.uz'+P+')';return t}
+try{if(!sessionStorage.getItem('src')){var q=new URLSearchParams(location.search);sessionStorage.setItem('src',(q.get('utm_source')?q.get('utm_source')+(q.get('utm_medium')?'/'+q.get('utm_medium'):''):(document.referrer?new URL(document.referrer).hostname:'прямой заход'))+' → '+location.pathname)}}catch(x){}
 document.addEventListener('submit',function(ev){var f=ev.target;if(!f.classList||!f.classList.contains('lead-form'))return;ev.preventDefault();
-var u='https://t.me/Scene_uz?text='+encodeURIComponent(leadMsg(f));try{__goal('telegram','lead_form',f.getAttribute('data-place')||'form')}catch(x){}try{ym(114914140,'reachGoal','lead_form',{page:P,direction:dir||'-'})}catch(x){}
-var w=window.open(u,'_blank');if(!w)location.href=u;},true);
+var g=function(n){var x=f.querySelector('[name='+n+']');return x?String(x.value||'').trim():''};var ph=g('phone'),dg=ph.replace(/\D/g,''),er=f.querySelector('.lf-err');
+if(dg.length<9||(dg.indexOf('998')===0&&dg.length<12)){if(er)er.hidden=false;var pi=f.querySelector('[name=phone]');if(pi)pi.focus();return}if(er)er.hidden=true;
+var msg=leadMsg(f),tg='https://t.me/Scene_uz?text='+encodeURIComponent(msg+'\nТел: '+ph),btn=f.querySelector('button[type=submit]');if(btn){btn.disabled=true;btn.style.opacity=.6}
+var kid=g('who')==='kid',src='';try{src=sessionStorage.getItem('src')||''}catch(x){}
+var data={_subject:'Заявка с сайта: '+g('dir')+' — '+(g('name')||'без имени')+' '+ph,_template:'table',_captcha:'false','Имя':g('name')||'—','Телефон':ph,'Направление':g('dir'),'Для кого':kid?'ребёнок'+(g('age')?', '+g('age')+' лет':''):'взрослый','Удобное время':g('time'),'Страница':'scena.uz'+P,'Откуда пришёл':src||'—','Язык':f.getAttribute('data-lang')||lang,'Блок':f.getAttribute('data-place')||'-'};
+var done=function(ok){try{__goal('booking','lead_form',f.getAttribute('data-place')||'form');ym(114914140,'reachGoal',ok?'lead_sent':'lead_fallback',{page:P,direction:dir||'-'})}catch(x){}
+if(ok){[].forEach.call(f.children,function(c){if(!c.classList.contains('lf-ok'))c.style.display='none'});var o=f.querySelector('.lf-ok');if(o){o.hidden=false;var a=o.querySelector('a');if(a)a.href=tg}}
+else{var w=window.open(tg,'_blank');if(!w)location.href=tg;if(btn){btn.disabled=false;btn.style.opacity=1}}};
+fetch('https://formsubmit.co/ajax/azizalimov95@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)}).then(function(r){return r.json()}).then(function(j){done(j&&String(j.success)==='true')}).catch(function(){done(false)});},true);
 document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href="#zapis"]');if(!a)return;var f=document.querySelector('.lead-form');ev.preventDefault();
 if(f){f.scrollIntoView({behavior:'smooth',block:'center'});var s=f.querySelector('select');if(s)setTimeout(function(){s.focus()},400)}else{location.href='https://t.me/Scene_uz?text='+encodeURIComponent(msg)}},true);
 function presel(){if(!dir)return;var F=document.querySelectorAll('.lead-form select[name=dir]');var M={'вокал':0,'гитара':1,'фортепиано':2,'барабаны':3,'скрипка':4,'укулеле':5,'саксофон':6,'виолончель':7,'актёрское мастерство':8};
