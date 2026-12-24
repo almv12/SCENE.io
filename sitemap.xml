@@ -126,6 +126,50 @@
   </url>
   <url>
     <loc>https://scena.uz/vakansii/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/vakansii/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/vakansiyalar/"/>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/vakansii/pedagog-po-fortepiano/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/vakansii/pedagog-po-fortepiano/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/vakansiyalar/"/>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/vakansii/pedagog-po-vokalu/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/vakansii/pedagog-po-vokalu/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/vakansiyalar/"/>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/vakansii/pedagog-po-gitare/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/vakansii/pedagog-po-gitare/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/vakansiyalar/"/>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/vakansii/pedagog-po-barabanam/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/vakansii/pedagog-po-barabanam/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/vakansiyalar/"/>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/vakansii/pedagog-po-skripke/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/vakansii/pedagog-po-skripke/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/vakansiyalar/"/>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/vakansiyalar/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/vakansii/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/vakansiyalar/"/>
     <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
   </url>
