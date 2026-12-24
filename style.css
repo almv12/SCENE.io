@@ -137,3 +137,9 @@ img{max-width:100%;height:auto}
 .lead-form .lf-ok-ic{width:56px;height:56px;border-radius:50%;background:#dcfce7;color:#15803d;font-size:30px;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
 .lead-form .lf-ok p{color:#374151;margin:8px 0 16px}
 .btn-tg{display:inline-block;background:#229ED9;color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600}
+.pp-ov{position:fixed;inset:0;background:rgba(17,17,17,.55);z-index:1000;display:flex;align-items:center;justify-content:center;padding:16px;animation:ppf .2s ease}
+.pp-box{position:relative;width:100%;max-width:420px;max-height:92vh;overflow:auto;border-radius:18px}
+.pp-box .lead-form{margin:0;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.pp-x{position:absolute;top:8px;right:10px;z-index:2;width:36px;height:36px;border:0;border-radius:50%;background:#f3f4f6;font-size:24px;line-height:1;cursor:pointer;color:#111}
+@keyframes ppf{from{opacity:0}to{opacity:1}}
+@media (max-width:520px){.pp-ov{align-items:flex-end;padding:0}.pp-box{max-width:none;border-radius:18px 18px 0 0}.pp-box .lead-form{border-radius:18px 18px 0 0}}
