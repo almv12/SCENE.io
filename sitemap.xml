@@ -447,6 +447,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://scena.uz/stati/so-skolki-let-mozhno-igrat-na-gitare/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/stati/samyy-prostoy-muzykalnyy-instrument/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/stati/za-skolko-mozhno-nauchitsya-igrat/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://scena.uz/stati/polza-muzyki-dlya-razvitiya-rebenka/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/polza-muzyki-dlya-razvitiya-rebenka/"/>
     <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/musiqaning-bola-rivojlanishiga-foydasi/"/>
@@ -597,6 +612,16 @@
     <loc>https://scena.uz/uz/maqolalar/toshkentda-musiqa-maktabini-tanlash/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/kak-vybrat-muzykalnuyu-shkolu-v-tashkente/"/>
     <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/toshkentda-musiqa-maktabini-tanlash/"/>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/maqolalar/necha-yoshdan-gitara-chalish-mumkin/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/maqolalar/boshlovchilar-uchun-eng-oson-cholgu/</loc>
     <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
