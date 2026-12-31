@@ -187,6 +187,53 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://scena.uz/repetitor-po-vokalu/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/repetitor-po-vokalu/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/vokal-repetitori/"/>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/vokal-repetitori/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/repetitor-po-vokalu/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/vokal-repetitori/"/>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/repetitor-po-gitare/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/repetitor-po-gitare/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/gitara-repetitori/"/>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/gitara-repetitori/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/repetitor-po-gitare/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/gitara-repetitori/"/>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/repetitor-po-fortepiano/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/repetitor-po-fortepiano/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/pianino-repetitori/"/>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/pianino-repetitori/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/repetitor-po-fortepiano/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/pianino-repetitori/"/>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/repetitor-po-barabanam/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://scena.uz/ceny/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/ceny/"/>
     <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/narxlar/"/>
