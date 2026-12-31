@@ -145,6 +145,48 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://scena.uz/sintezator/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/sintezator/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/sintezator/"/>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/sintezator/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/sintezator/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/sintezator/"/>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/podarochnyy-sertifikat/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/podarochnyy-sertifikat/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/sovga-sertifikati/"/>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/sovga-sertifikati/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/podarochnyy-sertifikat/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/sovga-sertifikati/"/>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/muzykalnaya-shkola-mirzo-ulugbekskiy-rayon/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/muzykalnaya-shkola-mirzo-ulugbekskiy-rayon/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/mirzo-ulugbek-tumani-musiqa-maktabi/"/>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/mirzo-ulugbek-tumani-musiqa-maktabi/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/muzykalnaya-shkola-mirzo-ulugbekskiy-rayon/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/mirzo-ulugbek-tumani-musiqa-maktabi/"/>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://scena.uz/ceny/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/ceny/"/>
     <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/narxlar/"/>
@@ -496,6 +538,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://scena.uz/stati/chem-zanyat-rebenka-na-zimnih-kanikulah/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://scena.uz/stati/polza-muzyki-dlya-razvitiya-rebenka/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/stati/polza-muzyki-dlya-razvitiya-rebenka/"/>
     <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/maqolalar/musiqaning-bola-rivojlanishiga-foydasi/"/>
@@ -696,6 +743,11 @@
   </url>
   <url>
     <loc>https://scena.uz/uz/maqolalar/qancha-vaqtda-cholgu-chalishni-organish-mumkin/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/maqolalar/qishki-tatilda-bolani-nima-bilan-band-qilish/</loc>
     <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
