@@ -101,7 +101,7 @@ details p{margin:10px 0 0}
   .sticky a.s-book{flex:1.35 1 0}
   .sticky a.s-call{border-color:var(--ink)}
   .s-call{border:2px solid var(--ink)}
-  .s-tg{background:#229ED9;color:#fff}
+  .s-tg{background:#177AB2;color:#fff}
   .s-book{background:var(--y);color:#000}
 }
 @media (max-width:520px){.why{grid-template-columns:1fr}.sec{padding:40px 0}}
@@ -136,7 +136,7 @@ img{max-width:100%;height:auto}
 .lead-form .lf-ok{text-align:center;padding:18px 4px}
 .lead-form .lf-ok-ic{width:56px;height:56px;border-radius:50%;background:#dcfce7;color:#15803d;font-size:30px;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
 .lead-form .lf-ok p{color:#374151;margin:8px 0 16px}
-.btn-tg{display:inline-block;background:#229ED9;color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600}
+.btn-tg{display:inline-block;background:#177AB2;color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600}
 .pp-ov{position:fixed;inset:0;background:rgba(17,17,17,.55);z-index:1000;display:flex;align-items:center;justify-content:center;padding:16px;animation:ppf .2s ease}
 .pp-box{position:relative;width:100%;max-width:420px;max-height:92vh;overflow:auto;border-radius:18px}
 .pp-box .lead-form{margin:0;box-shadow:0 20px 60px rgba(0,0,0,.3)}
