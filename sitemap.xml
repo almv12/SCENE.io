@@ -234,6 +234,48 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://scena.uz/napisanie-pesen/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/napisanie-pesen/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/qoshiq-yozish/"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/qoshiq-yozish/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/napisanie-pesen/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/qoshiq-yozish/"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/teoriya-muzyki/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/teoriya-muzyki/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/musiqa-nazariyasi/"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/musiqa-nazariyasi/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/teoriya-muzyki/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/musiqa-nazariyasi/"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/bitmeyking/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/bitmeyking/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/bitmeyking/"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/bitmeyking/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/bitmeyking/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/bitmeyking/"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://scena.uz/ceny/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/ceny/"/>
     <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/narxlar/"/>
