@@ -290,6 +290,62 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://scena.uz/kupit-gitaru/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/kupit-gitaru/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/gitara-sotib-olish/"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/gitara-sotib-olish/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/kupit-gitaru/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/gitara-sotib-olish/"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/kupit-sintezator-cifrovoe-pianino/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/kupit-sintezator-cifrovoe-pianino/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/sintezator-sotib-olish/"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/sintezator-sotib-olish/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/kupit-sintezator-cifrovoe-pianino/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/sintezator-sotib-olish/"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/kupit-barabany/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/kupit-barabany/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/baraban-sotib-olish/"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/baraban-sotib-olish/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/kupit-barabany/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/baraban-sotib-olish/"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/kupit-ukulele/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/kupit-ukulele/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/ukulele-sotib-olish/"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/ukulele-sotib-olish/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/kupit-ukulele/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/ukulele-sotib-olish/"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://scena.uz/ceny/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/ceny/"/>
     <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/narxlar/"/>
