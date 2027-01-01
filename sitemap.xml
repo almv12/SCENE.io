@@ -276,6 +276,20 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://scena.uz/onlayn-uroki-muzyki/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/onlayn-uroki-muzyki/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/onlayn-musiqa-darslari/"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/uz/onlayn-musiqa-darslari/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/onlayn-uroki-muzyki/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/onlayn-musiqa-darslari/"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://scena.uz/ceny/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://scena.uz/ceny/"/>
     <xhtml:link rel="alternate" hreflang="uz" href="https://scena.uz/uz/narxlar/"/>
@@ -1152,6 +1166,11 @@
   </url>
   <url>
     <loc>https://scena.uz/en/gift-certificates/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scena.uz/en/online-music-lessons/</loc>
     <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
   </url>
